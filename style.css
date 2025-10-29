@@ -1,0 +1,59 @@
+ body {
+            background-color: #f8f9fa; 
+        }
+        .custom-navbar {
+            background-color: #5b5b5b;
+            color: white;
+            padding: 0.5rem 1rem;
+        }
+        .custom-menu-body {
+            background-color: #5b5b5b; 
+            padding: 1rem;
+        }
+        .custom-menu-body .nav-link, 
+        .custom-menu-body .form-control::placeholder {
+            color: #d1d1d1; 
+        }
+        .custom-menu-body .nav-link:hover {
+            color: white;
+        }
+        .custom-search-input {
+            width: 100%;
+            margin-bottom: 0.5rem;
+        }
+        .lorem-block {
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            background-color: white;
+            border: 1px solid #e9ecef;
+        }
+
+        
+        #textCarousel {
+            text-align: center;
+            padding: 1rem 0;
+            margin-bottom: 1.5rem;
+        }
+        #textCarousel .carousel-item {
+            color: #333;
+            font-size: 1.25rem;
+            font-weight: 500;
+            text-decoration: underline; 
+            min-height: 1.5em; 
+        }
+        
+       
+        .option-item {
+            border: 1px solid #ddd;
+            padding: 0.75rem 1rem;
+            margin-bottom: -1px; 
+        }
+        .option-item:first-child {
+            border-top-left-radius: 0.25rem;
+            border-top-right-radius: 0.25rem;
+        }
+        .option-item:last-child {
+            border-bottom-left-radius: 0.25rem;
+            border-bottom-right-radius: 0.25rem;
+            margin-bottom: 0;
+        }
